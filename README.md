@@ -89,7 +89,6 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nedainst)
 [![Email](https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:hello@nedainst.dev)
 
-<sub>monochrome · crafted for <a href="https://github.com/nedainst">@nedainst</a></sub>
 
 <!-- Monochrome Wave Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,100:000000&height=100&section=footer" width="100%" alt="footer wave" />
