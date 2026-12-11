@@ -56,21 +56,11 @@
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nedainst&theme=github_dark" alt="nedainst's Profile Details" />
+<img src="./assets/stats.svg" width="100%" alt="nedainst monochrome stats" />
 
 <br />
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nedainst&theme=github_dark" alt="nedainst's GitHub stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nedainst&theme=github_dark" alt="Most Commit Language" />
-
-<br />
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nedainst&theme=github_dark" alt="Top Languages by Repo" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nedainst&theme=github_dark&utcOffset=7" alt="Productive Time (WIB)" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com?user=nedainst&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=a1a1aa&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=nedainst&background=09090b&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=a1a1aa&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
 
 </div>
 

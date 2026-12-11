@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 230" width="820" height="230" role="img" aria-label="nedainst monochrome stats">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="0" y="0" width="340" height="10" rx="5" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .hdr { font-size: 12px; fill: #71717a; font-weight: 700; letter-spacing: 1.4px; }
+      .label { font-size: 13px; fill: #a1a1aa; }
+      .num { font-size: 13.5px; fill: #ffffff; font-weight: 700; }
+      .val { font-size: 12.5px; fill: #d4d4d8; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="818" height="228" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1.5" />
+
+  <!-- Left: GitHub Stats -->
+  <g transform="translate(36, 40)">
+    <text x="0" y="0" class="mono hdr">GITHUB STATS</text>
+    <line x1="0" y1="12" x2="320" y2="12" stroke="#18181b" stroke-width="1" />
+    <g transform="translate(0, 42)">
+      <g transform="translate(0, 0)"><text x="0" y="0" class="mono label">Total Stars</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 28)"><text x="0" y="0" class="mono label">Total Commits</text><text x="320" y="0" text-anchor="end" class="mono num">75</text></g><g transform="translate(0, 56)"><text x="0" y="0" class="mono label">Total PRs</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 84)"><text x="0" y="0" class="mono label">Total Issues</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 112)"><text x="0" y="0" class="mono label">Public Repos</text><text x="320" y="0" text-anchor="end" class="mono num">13</text></g>
+    </g>
+  </g>
+
+  <!-- Center Divider -->
+  <line x1="400" y1="28" x2="400" y2="202" stroke="#27272a" stroke-width="1" />
+
+  <!-- Right: Top Languages -->
+  <g transform="translate(444, 40)">
+    <text x="0" y="0" class="mono hdr">TOP LANGUAGES</text>
+    <g transform="translate(0, 20)" clip-path="url(#bar-clip)">
+      <rect x="0.00" y="0" width="98.91" height="10" fill="#ffffff" /><rect x="98.91" y="0" width="87.14" height="10" fill="#d4d4d8" /><rect x="186.05" y="0" width="57.04" height="10" fill="#a1a1aa" /><rect x="243.09" y="0" width="55.20" height="10" fill="#71717a" /><rect x="298.29" y="0" width="41.71" height="10" fill="#52525b" />
+    </g>
+    <g transform="translate(0, 56)">
+      <g transform="translate(0, 0)"><circle cx="5" cy="-4" r="4" fill="#ffffff" /><text x="18" y="0" class="mono label">PHP</text><text x="340" y="0" text-anchor="end" class="mono val">29.1%</text></g><g transform="translate(0, 24)"><circle cx="5" cy="-4" r="4" fill="#d4d4d8" /><text x="18" y="0" class="mono label">TypeScript</text><text x="340" y="0" text-anchor="end" class="mono val">25.6%</text></g><g transform="translate(0, 48)"><circle cx="5" cy="-4" r="4" fill="#a1a1aa" /><text x="18" y="0" class="mono label">JavaScript</text><text x="340" y="0" text-anchor="end" class="mono val">16.8%</text></g><g transform="translate(0, 72)"><circle cx="5" cy="-4" r="4" fill="#71717a" /><text x="18" y="0" class="mono label">Blade</text><text x="340" y="0" text-anchor="end" class="mono val">16.2%</text></g><g transform="translate(0, 96)"><circle cx="5" cy="-4" r="4" fill="#52525b" /><text x="18" y="0" class="mono label">Python</text><text x="340" y="0" text-anchor="end" class="mono val">3.0%</text></g>
+    </g>
+  </g>
+</svg>
