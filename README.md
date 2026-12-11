@@ -21,15 +21,11 @@
 
 ### `// about`
 
-```ts
-const thieyy = {
-  github: "@nedainst",
-  campus: "FILKOM UB 2026 — Information System",
-  focus: ["Full-Stack Web", "Clean Architecture", "Minimalist UI"],
-  currently: "building & shipping things on the web",
-  motto: "less noise, more signal.",
-};
-```
+<div align="center">
+
+<img src="./assets/fastfetch.svg" width="100%" alt="thieyy fastfetch" />
+
+</div>
 
 ---
 
