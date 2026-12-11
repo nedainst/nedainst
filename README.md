@@ -55,6 +55,12 @@ motto: "simplicity is the ultimate sophistication."
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=thieyy&show_icons=true&hide_border=false&bg_color=000000&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&border_color=27272a" alt="thieyy's GitHub stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thieyy&layout=compact&hide_border=false&bg_color=000000&title_color=ffffff&text_color=a1a1aa&border_color=27272a" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thieyy&theme=github_dark" alt="thieyy's Profile Details" />
+
+<br />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thieyy&theme=github_dark" alt="thieyy's GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thieyy&theme=github_dark" alt="Top Languages" />
 
 <br />
 
