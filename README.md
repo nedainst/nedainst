@@ -53,16 +53,16 @@ motto: "simplicity is the ultimate sophistication."
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thieyy&theme=github_dark" alt="thieyy's Profile Details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nedainst&theme=github_dark" alt="thieyy's Profile Details" />
 
 <br />
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thieyy&theme=github_dark" alt="thieyy's GitHub stats" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thieyy&theme=github_dark" alt="Top Languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nedainst&theme=github_dark" alt="thieyy's GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nedainst&theme=github_dark" alt="Top Languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=thieyy&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=a1a1aa&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=nedainst&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=a1a1aa&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
 
 </div>
 
