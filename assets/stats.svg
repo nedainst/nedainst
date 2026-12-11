@@ -21,7 +21,7 @@
     <text x="0" y="0" class="mono hdr">GITHUB STATS</text>
     <line x1="0" y1="12" x2="320" y2="12" stroke="#18181b" stroke-width="1" />
     <g transform="translate(0, 42)">
-      <g transform="translate(0, 0)"><text x="0" y="0" class="mono label">Total Stars</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 28)"><text x="0" y="0" class="mono label">Total Commits</text><text x="320" y="0" text-anchor="end" class="mono num">75</text></g><g transform="translate(0, 56)"><text x="0" y="0" class="mono label">Total PRs</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 84)"><text x="0" y="0" class="mono label">Total Issues</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 112)"><text x="0" y="0" class="mono label">Public Repos</text><text x="320" y="0" text-anchor="end" class="mono num">13</text></g>
+      <g transform="translate(0, 0)"><text x="0" y="0" class="mono label">Total Stars</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 28)"><text x="0" y="0" class="mono label">Total Commits</text><text x="320" y="0" text-anchor="end" class="mono num">86</text></g><g transform="translate(0, 56)"><text x="0" y="0" class="mono label">Total PRs</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 84)"><text x="0" y="0" class="mono label">Total Issues</text><text x="320" y="0" text-anchor="end" class="mono num">0</text></g><g transform="translate(0, 112)"><text x="0" y="0" class="mono label">Public Repos</text><text x="320" y="0" text-anchor="end" class="mono num">13</text></g>
     </g>
   </g>
 
