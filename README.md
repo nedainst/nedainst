@@ -2,7 +2,7 @@
 
 <!-- Minimalist Typing Header -->
 <a href="https://github.com/thieyy">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=A1A1AA&center=true&vCenter=true&width=500&lines=hey%2C+i'm+thieyy.;building+things+in+monochrome.;less+noise%2C+more+code." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=1000&color=A1A1AA&center=true&vCenter=true&width=500&lines=hey%2C+i'm+thieyy.;Filkom+UB+2026;Information+System" alt="Typing SVG" />
 </a>
 
 <p>
