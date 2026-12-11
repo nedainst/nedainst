@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" role="img" aria-label="thieyy fastfetch terminal">
+  <defs>
+    <clipPath id="window-clip">
+      <rect x="1" y="1" width="818" height="338" rx="12" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .title { font-size: 12px; fill: #a1a1aa; font-weight: 500; }
+      .prompt-sym { font-size: 13.5px; fill: #ffffff; font-weight: 700; }
+      .prompt-cmd { font-size: 13.5px; fill: #d4d4d8; }
+      .ascii { font-size: 13.5px; fill: #ffffff; font-weight: 600; }
+      .ascii-dim { font-size: 11px; fill: #52525b; }
+      .user { font-size: 14px; fill: #ffffff; font-weight: 700; }
+      .at { font-size: 14px; fill: #71717a; font-weight: 400; }
+      .sep { font-size: 13px; fill: #3f3f46; }
+      .key { font-size: 13px; fill: #ffffff; font-weight: 700; }
+      .colon { font-size: 13px; fill: #71717a; }
+      .val { font-size: 13px; fill: #d4d4d8; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#window-clip)">
+    <!-- Terminal Background -->
+    <rect x="1" y="1" width="818" height="338" rx="12" fill="#09090b" />
+
+    <!-- Titlebar -->
+    <rect x="1" y="1" width="818" height="38" fill="#111114" />
+    <line x1="1" y1="39" x2="819" y2="39" stroke="#27272a" stroke-width="1" />
+
+    <!-- Monochrome Window Controls -->
+    <circle cx="24" cy="20" r="5.5" fill="#ffffff" />
+    <circle cx="44" cy="20" r="5.5" fill="#71717a" />
+    <circle cx="64" cy="20" r="5.5" fill="#3f3f46" />
+
+    <!-- Window Title -->
+    <text x="410" y="24" text-anchor="middle" class="mono title">nedainst@archlinux — fastfetch</text>
+
+    <!-- Command Prompt -->
+    <text x="28" y="68" class="mono">
+      <tspan class="prompt-sym">❯ </tspan>
+      <tspan class="prompt-cmd">fastfetch</tspan>
+    </text>
+
+    <!-- Left Column: Arch Linux Monochrome ASCII -->
+    <g class="mono ascii" xml:space="preserve">
+      <text x="46" y="108">        /\</text>
+      <text x="46" y="128">       /  \</text>
+      <text x="46" y="148">      /\   \</text>
+      <text x="46" y="168">     /      \</text>
+      <text x="46" y="188">    /   ,,   \</text>
+      <text x="46" y="208">   /   |  |  -\</text>
+      <text x="46" y="228">  /_-''    ''-_\</text>
+    </g>
+    <text x="115" y="264" text-anchor="middle" class="mono ascii-dim">[ arch · monochrome ]</text>
+
+    <!-- Right Column: System Info -->
+    <g class="mono" transform="translate(265, 96)">
+      <text x="0" y="0">
+        <tspan class="user">nedainst</tspan><tspan class="at">@</tspan><tspan class="user">archlinux</tspan>
+      </text>
+      <text x="0" y="18" class="sep">──────────────────────────────────────</text>
+
+      <text x="0" y="38"><tspan class="key">Alias</tspan><tspan class="colon">   : </tspan><tspan class="val">thieyy</tspan></text>
+      <text x="0" y="56"><tspan class="key">OS</tspan><tspan class="colon">      : </tspan><tspan class="val">Arch Linux x86_64</tspan></text>
+      <text x="0" y="74"><tspan class="key">Host</tspan><tspan class="colon">    : </tspan><tspan class="val">FILKOM UB 2026</tspan></text>
+      <text x="0" y="92"><tspan class="key">Kernel</tspan><tspan class="colon">  : </tspan><tspan class="val">Information System</tspan></text>
+      <text x="0" y="110"><tspan class="key">Shell</tspan><tspan class="colon">   : </tspan><tspan class="val">zsh 5.9</tspan></text>
+      <text x="0" y="128"><tspan class="key">WM</tspan><tspan class="colon">      : </tspan><tspan class="val">Hyprland (Monochrome)</tspan></text>
+      <text x="0" y="146"><tspan class="key">Focus</tspan><tspan class="colon">   : </tspan><tspan class="val">Full-Stack Web · Clean UI</tspan></text>
+      <text x="0" y="164"><tspan class="key">Stack</tspan><tspan class="colon">   : </tspan><tspan class="val">TS · JS · PHP · Laravel · React</tspan></text>
+      <text x="0" y="182"><tspan class="key">Motto</tspan><tspan class="colon">   : </tspan><tspan class="val">less noise, more signal.</tspan></text>
+
+      <!-- Monochrome Palette Blocks -->
+      <g transform="translate(0, 202)">
+        <rect x="0"   y="0" width="22" height="14" rx="2" fill="#ffffff" />
+        <rect x="26"  y="0" width="22" height="14" rx="2" fill="#e4e4e7" />
+        <rect x="52"  y="0" width="22" height="14" rx="2" fill="#a1a1aa" />
+        <rect x="78"  y="0" width="22" height="14" rx="2" fill="#71717a" />
+        <rect x="104" y="0" width="22" height="14" rx="2" fill="#52525b" />
+        <rect x="130" y="0" width="22" height="14" rx="2" fill="#3f3f46" />
+        <rect x="156" y="0" width="22" height="14" rx="2" fill="#27272a" stroke="#3f3f46" stroke-width="0.8" />
+        <rect x="182" y="0" width="22" height="14" rx="2" fill="#18181b" stroke="#3f3f46" stroke-width="0.8" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Window Border -->
+  <rect x="1" y="1" width="818" height="338" rx="12" fill="none" stroke="#27272a" stroke-width="1.5" />
+</svg>
